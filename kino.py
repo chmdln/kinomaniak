@@ -27,7 +27,8 @@ LOG = ROOT / "calls.jsonl"
 FILMS = ROOT / "films.json"
 LIMIT = 1000      # max answer tokens
 MAX_PICKS = 3
-PRICE = {"gpt-6-luna": (0.10, 0.50)}  # $ per 1M tokens: input, output; other models (local) cost 0
+# $ per 1M tokens: input, cached input, output (OpenAI pricing page, 2026-11-29); other models (local) cost 0
+PRICE = {"gpt-6-luna": (0.10, 0.01, 0.50)}
 
 INSTRUCTIONS = """Ты подбираешь фильмы по запросу пользователя. Выбирать можно только фильмы из каталога.
 
@@ -81,6 +82,16 @@ def call_kwargs(model: str) -> dict:
     return {"reasoning_effort": "none", "max_completion_tokens": LIMIT}
 
 
+def cost(model: str, usage: dict | None) -> float:
+    """Price of one call in $: cached input tokens are billed at the lower cached rate."""
+    if not usage:
+        return 0.0
+    price_in, price_cached, price_out = PRICE.get(model, (0, 0, 0))
+    cached = (usage.get("prompt_tokens_details") or {}).get("cached_tokens") or 0
+    fresh = usage.get("prompt_tokens", 0) - cached
+    return (fresh * price_in + cached * price_cached + usage.get("completion_tokens", 0) * price_out) / 1e6
+
+
 def log(model: str, request: dict, outcome: str, started: float, completion=None, **extra) -> dict:
     """Append one row per model call to LOG."""
     row = {"time": datetime.now().isoformat(timespec="seconds"), "model": model,
@@ -89,9 +100,8 @@ def log(model: str, request: dict, outcome: str, started: float, completion=None
         row["id"] = getattr(completion, "id", None)
     usage = getattr(completion, "usage", None)
     if usage is not None:
-        price_in, price_out = PRICE.get(model, (0, 0))
         row["usage"] = usage.model_dump()
-        row["usd"] = (usage.prompt_tokens * price_in + usage.completion_tokens * price_out) / 1e6
+        row["usd"] = cost(model, row["usage"])
     row.update(extra)
     with LOG.open("a", encoding="utf-8") as f:
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -166,9 +176,22 @@ def pick(client, model: str, query: str, films: list[dict]) -> tuple[str, list]:
     return "ok", ids
 
 
-def main() -> int:
+def make_client(local: bool):
+    """Return (client, model): Ollama qwen with local=True, else cloud gpt-6-luna.
+
+    Loads .env; raises openai.OpenAIError if the cloud key is missing.
+    """
     from dotenv import load_dotenv
 
+    load_dotenv(ROOT / ".env")
+    if os.getenv("OPENAI_BASE_URL") == "":  # empty value from .env.example would break the SDK
+        del os.environ["OPENAI_BASE_URL"]
+    if local:
+        return openai.OpenAI(base_url=OLLAMA_URL, api_key="ollama"), LOCAL_MODEL
+    return openai.OpenAI(), MODEL
+
+
+def main() -> int:
     args = sys.argv[1:]
     local = "--local" in args
     query = " ".join(a for a in args if a != "--local").strip()
@@ -176,17 +199,14 @@ def main() -> int:
         print('Использование: uv run kino.py [--local] "запрос"')
         return 2
 
-    load_dotenv(ROOT / ".env")
-    if os.getenv("OPENAI_BASE_URL") == "":  # empty value from .env.example would break the SDK
-        del os.environ["OPENAI_BASE_URL"]
     try:
-        client = openai.OpenAI(base_url=OLLAMA_URL, api_key="ollama") if local else openai.OpenAI()
+        client, model = make_client(local)
     except openai.OpenAIError as e:
         print(f"Не удалось создать клиент: {e}")
         return 1
 
     films = json.loads(FILMS.read_text(encoding="utf-8"))
-    outcome, _ = pick(client, LOCAL_MODEL if local else MODEL, query, films)
+    outcome, _ = pick(client, model, query, films)
     return 0 if outcome in ("ok", "no_match") else 1
 
 

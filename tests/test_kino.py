@@ -172,6 +172,15 @@ def test_local_qwen_without_reasoning(films):
     assert "max_tokens" in call  # Ollama ignores max_completion_tokens
 
 
+def test_cost_uses_cached_price():
+    usage = {"prompt_tokens": 10_000, "completion_tokens": 100,
+             "prompt_tokens_details": {"cached_tokens": 8_000}}
+    # 2 000 fresh × $0.10 + 8 000 cached × $0.01 + 100 out × $0.50, per 1M tokens
+    assert kino.cost("gpt-6-luna", usage) == pytest.approx((2_000 * 0.10 + 8_000 * 0.01 + 100 * 0.50) / 1e6)
+    assert kino.cost("qwen3.5:4b", usage) == 0
+    assert kino.cost("gpt-6-luna", None) == 0
+
+
 # ---------- module contract ----------
 
 def test_import_prints_nothing():
