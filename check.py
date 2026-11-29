@@ -70,8 +70,9 @@ def main() -> int:
 
     films = json.loads(kino.FILMS.read_text(encoding="utf-8"))
     queries = json.loads(QUERIES.read_text(encoding="utf-8"))
+    width = max(len("ожидание"), *(len(describe(q.get("expect", {}))) for q in queries))
     print(f"Модель {model}, запросов {len(queries)}, фильмов в каталоге {len(films)}\n")
-    print(f"{'#':>2}  {'исход':13} {'показаны':22} {'ожидание':34} итог  запрос")
+    print(f"{'#':>2}  {'исход':13} {'показаны':22} {'ожидание':{width}} итог  запрос")
 
     start_line = log_lines()
     started = time.time()
@@ -84,7 +85,7 @@ def main() -> int:
         results.append(result)
         mark = {True: "✅", False: "❌", None: "–"}[result]
         shown = ", ".join(map(str, ids)) or "-"
-        print(f"{n:>2}  {outcome:13} {shown[:22]:22} {describe(q.get('expect', {}))[:34]:34} {mark}    {q['query']}")
+        print(f"{n:>2}  {outcome:13} {shown[:22]:22} {describe(q.get('expect', {})):{width}} {mark}    {q['query']}")
 
     rows = new_rows(start_line)
     rejected = [i for row in rows for i in row.get("rejected", [])]
