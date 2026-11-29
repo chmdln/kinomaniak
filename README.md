@@ -213,9 +213,9 @@ All local runs were on an Apple M1 with 8 GB RAM, Ollama 0.40.19, with reasoning
 
 ## 8. Autograder
 
-`python3 -I kino_check.py <project>` (without `--live`):
-- **S02–S21 all ok:** no keys in history, catalog, query set, log, `uv sync --frozen`, 19 tests, and every fake-client scenario (correct answer, foreign id, repeat, 4 films, no_match, refusal, truncation, network error, API 5xx, prompt tags, log fields, a foreign catalog, log vs `queries.json`).
-- **S01** failed only before this README existed.
+`python3 -I kino_check.py <project>` (without `--live`): **«Common: автопроверка пройдена», S01–S21 all ok.** That covers required files, no keys in history, catalog, query set, log, `uv sync --frozen`, 19 tests, and every fake-client scenario (correct answer, foreign id, repeat, 4 films, no_match, refusal, truncation, network error, API 5xx, prompt tags, log fields, a foreign catalog, log vs `queries.json`).
+
+The checker's log line matches section 5: «Журнал: 39 строк; исходы {'ok': 27, 'no_match': 11, 'invalid': 1}; модели {'gpt-6-luna': 34, 'qwen3.5:4b': 5}; $0.0337; отклонённых id 0».
 
 For the live run, see section 7.
 
