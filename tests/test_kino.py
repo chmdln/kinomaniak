@@ -6,6 +6,7 @@ autograder's checks so problems show up locally first.
 
 import json
 import os
+import re
 import subprocess
 import sys
 import typing
@@ -132,7 +133,8 @@ def test_prompt_has_tagged_catalog_and_query(films):
     [call] = client.calls
     assert call["model"] == FAKE_MODEL
     prompt = "\n".join(str(m["content"]) for m in call["messages"])
-    catalog = prompt.split("<каталог>", 1)[1].split("</каталог>", 1)[0]
+    # The instructions also name the tags (rule 1, example), so the real catalog is the last block.
+    catalog = re.findall(r"<каталог>(.*?)</каталог>", prompt, re.S)[-1]
     for film in films:
         assert json.dumps(film["title"], ensure_ascii=False) in catalog
     assert f"<запрос>{QUERY}</запрос>" in prompt
