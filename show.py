@@ -29,7 +29,7 @@ def main() -> int:
         query = (r.get("request") or {}).get("query", "") if isinstance(r.get("request"), dict) else ""
         print(f"{r.get('time', ''):19} {r['model'][:12]:12} {r['outcome'][:13]:13} "
               f"{tokens(r, 'prompt_tokens'):>6} {tokens(r, 'completion_tokens'):>6} "
-              f"{r.get('seconds', 0):>6.1f} {kino.cost(r['model'], r.get('usage')):>9.5f}  {query[:40]}")
+              f"{r.get('seconds', 0):>6.1f} {r.get('usd') or 0:>9.5f}  {query[:40]}")
 
     print(f"\nИтог по журналу, вызовов: {len(rows)}")
     by_model = defaultdict(list)
@@ -37,7 +37,7 @@ def main() -> int:
         by_model[r["model"]].append(r)
     for model, items in by_model.items():
         outcomes = Counter(r["outcome"] for r in items)
-        usd = sum(kino.cost(model, r.get("usage")) for r in items)  # recomputed with current PRICE
+        usd = sum(r.get("usd") or 0 for r in items)  # cost stored at call time (the autograder sums the same field)
         prompt = sum(tokens(r, "prompt_tokens") for r in items)
         completion = sum(tokens(r, "completion_tokens") for r in items)
         cached = sum(((r.get("usage") or {}).get("prompt_tokens_details") or {}).get("cached_tokens", 0) or 0

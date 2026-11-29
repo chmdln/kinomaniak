@@ -89,7 +89,7 @@ def main() -> int:
 
     rows = new_rows(start_line)
     rejected = [i for row in rows for i in row.get("rejected", [])]
-    usd = sum(kino.cost(row["model"], row.get("usage")) for row in rows)
+    usd = sum(row.get("usd") or 0 for row in rows)
     tokens = sum((row.get("usage") or {}).get("total_tokens", 0) for row in rows)
     with_expect = [r for r in results if r is not None]
 
