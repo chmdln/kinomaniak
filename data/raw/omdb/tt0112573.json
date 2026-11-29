@@ -1,0 +1,36 @@
+{
+  "Title": "Braveheart",
+  "Year": "1995",
+  "Rated": "R",
+  "Released": "24 May 1995",
+  "Runtime": "178 min",
+  "Genre": "Drama, War",
+  "Director": "Mel Gibson",
+  "Writer": "Randall Wallace",
+  "Actors": "Mel Gibson, Sophie Marceau, Patrick McGoohan",
+  "Plot": "William Wallace is a Scottish rebel who leads an uprising against the cruel English ruler Edward Longshanks, who wishes to inherit the crown of Scotland for himself. When he was a young boy, William Wallace's father and brother, along with many others, lost their lives trying to free Scotland. Once he loses another of his loved ones, William Wallace begins his long quest to make Scotland free once and for all, along with the assistance of Robert the Bruce.",
+  "Language": "English, French, Latin, Gaelic, Italian",
+  "Country": "United States",
+  "Awards": "Won 5 Oscars. 34 wins & 34 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNGMxZDBhNGQtYTZlNi00N2UzLWI4NDEtNmUzNWM2NTdmZDA0XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.3/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "68/100"
+    }
+  ],
+  "Metascore": "68",
+  "imdbRating": "8.3",
+  "imdbVotes": "1,174,005",
+  "imdbID": "tt0112573",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$75,609,945",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

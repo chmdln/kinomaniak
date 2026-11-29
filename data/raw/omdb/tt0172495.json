@@ -1,0 +1,36 @@
+{
+  "Title": "Gladiator",
+  "Year": "2000",
+  "Rated": "R",
+  "Released": "05 May 2000",
+  "Runtime": "155 min",
+  "Genre": "Action, Adventure, Drama",
+  "Director": "Ridley Scott",
+  "Writer": "David Franzoni, John Logan, William Nicholson",
+  "Actors": "Russell Crowe, Joaquin Phoenix, Connie Nielsen",
+  "Plot": "Maximus is a powerful Roman general, loved by the people and the aging Emperor, Marcus Aurelius. Before his death, the Emperor chooses Maximus to be his heir over his own son, Commodus, and a power struggle leaves Maximus and his family condemned to death. The powerful general is captured and put into the Gladiator games until he dies. The only desire that fuels him now is the chance to rise to the top so that he will be able to look into the eyes of the man who will feel his revenge.",
+  "Language": "English",
+  "Country": "United Kingdom, Malta, Morocco, United States",
+  "Awards": "Won 5 Oscars. 61 wins & 105 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.5/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "67/100"
+    }
+  ],
+  "Metascore": "67",
+  "imdbRating": "8.5",
+  "imdbVotes": "1,886,962",
+  "imdbID": "tt0172495",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$187,705,427",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

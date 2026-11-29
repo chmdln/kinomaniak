@@ -1,0 +1,36 @@
+{
+  "Title": "Home Alone",
+  "Year": "1990",
+  "Rated": "PG",
+  "Released": "16 Nov 1990",
+  "Runtime": "103 min",
+  "Genre": "Comedy, Family",
+  "Director": "Chris Columbus",
+  "Writer": "John Hughes",
+  "Actors": "Macaulay Culkin, Joe Pesci, Daniel Stern",
+  "Plot": "It is Christmas time and the McCallister family is preparing for a vacation in Paris, France. But the youngest in the family, Kevin (Macaulay Culkin), got into a scuffle with his older brother Buzz (Devin Ratray) and was sent to his room, which is on the third floor of his house. Then, the next morning, while the rest of the family was in a rush to make it to the airport on time, they completely forgot about Kevin, who now has the house all to himself. Being home alone was fun for Kevin, having a pizza all to himself, jumping on his parents' bed, and making a mess. Then, Kevin discovers about two burglars, Harry (Joe Pesci) and Marv (Daniel Stern), about to rob his house on Christmas Eve. Kevin acts quickly by wiring his own house with makeshift booby traps to stop the burglars and to bring them to justice.",
+  "Language": "English, French",
+  "Country": "United States",
+  "Awards": "Nominated for 2 Oscars. 13 wins & 8 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNzNmNmQ2ZDEtMTc1MS00NjNiLThlMGUtZmQxNTg1Nzg5NWMzXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.8/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "63/100"
+    }
+  ],
+  "Metascore": "63",
+  "imdbRating": "7.8",
+  "imdbVotes": "756,350",
+  "imdbID": "tt0099785",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$285,761,243",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

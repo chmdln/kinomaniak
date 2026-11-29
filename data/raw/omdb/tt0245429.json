@@ -1,0 +1,36 @@
+{
+  "Title": "Spirited Away",
+  "Year": "2003",
+  "Rated": "PG",
+  "Released": "28 Mar 2003",
+  "Runtime": "124 min",
+  "Genre": "Animation, Adventure, Family",
+  "Director": "Hayao Miyazaki",
+  "Writer": "Hayao Miyazaki",
+  "Actors": "Miyu Irino, Rumi Hiiragi, Mari Natsuki",
+  "Plot": "The fanciful adventures of a ten-year-old girl named Chihiro, who discovers a secret world when she and her family get lost and venture through a hillside tunnel. When her parents undergo a mysterious transformation, Chihiro must fend for herself as she encounters strange spirits, assorted creatures and a grumpy sorceress who seeks to prevent her from returning to the human world.",
+  "Language": "Japanese, English",
+  "Country": "Japan, United States",
+  "Awards": "Won 1 Oscar. 58 wins & 31 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.6/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "96/100"
+    }
+  ],
+  "Metascore": "96",
+  "imdbRating": "8.6",
+  "imdbVotes": "988,028",
+  "imdbID": "tt0245429",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$14,821,254",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

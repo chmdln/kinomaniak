@@ -1,0 +1,36 @@
+{
+  "Title": "La La Land",
+  "Year": "2016",
+  "Rated": "PG-13",
+  "Released": "25 Dec 2016",
+  "Runtime": "128 min",
+  "Genre": "Comedy, Drama, Music",
+  "Director": "Damien Chazelle",
+  "Writer": "Damien Chazelle",
+  "Actors": "Ryan Gosling, Emma Stone, Rosemarie DeWitt",
+  "Plot": "Aspiring actress serves lattes to movie stars in between auditions and jazz musician Sebastian scrapes by playing cocktail-party gigs in dingy bars. But as success mounts, they are faced with decisions that fray the fragile fabric of their love affair, and the dreams they worked so hard to maintain in each other threaten to rip them apart.",
+  "Language": "English, Cantonese",
+  "Country": "United States, Hong Kong",
+  "Awards": "Won 6 Oscars. 247 wins & 316 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMDllYjliOTUtMDJjZC00ODIzLWJmNGMtOWI2NzQxMjA2NzdlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.0/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "94/100"
+    }
+  ],
+  "Metascore": "94",
+  "imdbRating": "8.0",
+  "imdbVotes": "780,882",
+  "imdbID": "tt3783958",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$151,101,803",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

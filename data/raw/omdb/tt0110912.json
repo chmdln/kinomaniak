@@ -1,0 +1,36 @@
+{
+  "Title": "Pulp Fiction",
+  "Year": "1994",
+  "Rated": "R",
+  "Released": "14 Oct 1994",
+  "Runtime": "154 min",
+  "Genre": "Crime, Drama",
+  "Director": "Quentin Tarantino",
+  "Writer": "Quentin Tarantino, Roger Avary",
+  "Actors": "John Travolta, Uma Thurman, Samuel L. Jackson",
+  "Plot": "Jules Winnfield (Samuel L. Jackson) and Vincent Vega (John Travolta) are two hitmen who are out to retrieve a suitcase stolen from their employer, mob boss Marsellus Wallace (Ving Rhames). Wallace has also asked Vincent to take his wife Mia (Uma Thurman) out a few days later when Wallace himself will be out of town. Butch Coolidge (Bruce Willis) is an aging boxer who is paid by Wallace to lose his fight. The lives of these seemingly unrelated people are woven together comprising of a series of funny, bizarre and uncalled-for incidents.",
+  "Language": "English, Spanish, French",
+  "Country": "United States",
+  "Awards": "Won 1 Oscar. 69 wins & 73 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.8/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "95/100"
+    }
+  ],
+  "Metascore": "95",
+  "imdbRating": "8.8",
+  "imdbVotes": "2,473,737",
+  "imdbID": "tt0110912",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$107,928,762",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

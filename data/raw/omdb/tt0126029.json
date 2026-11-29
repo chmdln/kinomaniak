@@ -1,0 +1,36 @@
+{
+  "Title": "Shrek",
+  "Year": "2001",
+  "Rated": "PG",
+  "Released": "18 May 2001",
+  "Runtime": "90 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Andrew Adamson, Vicky Jenson",
+  "Writer": "William Steig, Ted Elliott, Terry Rossio",
+  "Actors": "Mike Myers, Eddie Murphy, Cameron Diaz",
+  "Plot": "When a green ogre named Shrek discovers his swamp has been 'swamped' with all sorts of fairytale creatures by the scheming Lord Farquaad, Shrek sets out with a very loud donkey by his side to 'persuade' Farquaad to give Shrek his swamp back. Instead, a deal is made. Farquaad, who wants to become the King, sends Shrek to rescue Princess Fiona, who is awaiting her true love in a tower guarded by a fire-breathing dragon. But once they head back with Fiona, it starts to become apparent that not only does Shrek, an ugly ogre, begin to fall in love with the lovely princess, but Fiona is also hiding a huge secret.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Won 1 Oscar. 40 wins & 60 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BN2FkMTRkNTUtYTI0NC00ZjI4LWI5MzUtMDFmOGY0NmU2OGY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.9/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "84/100"
+    }
+  ],
+  "Metascore": "84",
+  "imdbRating": "7.9",
+  "imdbVotes": "823,205",
+  "imdbID": "tt0126029",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$270,491,111",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

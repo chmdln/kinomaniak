@@ -1,0 +1,36 @@
+{
+  "Title": "Psycho",
+  "Year": "1960",
+  "Rated": "R",
+  "Released": "08 Sep 1960",
+  "Runtime": "109 min",
+  "Genre": "Drama, Horror, Mystery",
+  "Director": "Alfred Hitchcock",
+  "Writer": "Joseph Stefano, Robert Bloch",
+  "Actors": "Anthony Perkins, Janet Leigh, Vera Miles",
+  "Plot": "Phoenix office worker Marion Crane is fed up with the way life has treated her. She has to meet her lover Sam in lunch breaks, and they cannot get married because Sam has to give most of his money away in alimony. One Friday, Marion is trusted to bank forty thousand dollars by her employer. Seeing the opportunity to take the money and start a new life, Marion leaves town and heads towards Sam's California store. Tired after the long drive and caught in a storm, she gets off the main highway and pulls into the Bates Motel. The motel is managed by a quiet young man called Norman who seems to be dominated by his mother.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Nominated for 4 Oscars. 9 wins & 14 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYjZhMzFiZjItODA3ZC00MmRhLWIzMGYtMmVjOWUwYTA3MTRjXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.5/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "97/100"
+    }
+  ],
+  "Metascore": "97",
+  "imdbRating": "8.5",
+  "imdbVotes": "796,192",
+  "imdbID": "tt0054215",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$32,181,230",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

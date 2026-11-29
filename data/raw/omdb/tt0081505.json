@@ -1,0 +1,36 @@
+{
+  "Title": "The Shining",
+  "Year": "1980",
+  "Rated": "R",
+  "Released": "13 Jun 1980",
+  "Runtime": "146 min",
+  "Genre": "Drama, Horror",
+  "Director": "Stanley Kubrick",
+  "Writer": "Stephen King, Stanley Kubrick, Diane Johnson",
+  "Actors": "Jack Nicholson, Shelley Duvall, Danny Lloyd",
+  "Plot": "After landing a job as an off-season caretaker, Jack Torrance, an aspiring author and recovering alcoholic, drags his wife Wendy and gifted son Danny to snow-covered Colorado's secluded Overlook Hotel. However, writer's block prevents Jack from pursuing a new writing career. Everything has its time, however. First, the manager must give Jack a grand tour. Then, Mr Hallorann, the facility's aging chef, chats with Danny about rare psychic gifts. The mysterious employee also warns the boy about the cavernous hotel's abandoned rooms. Room 237, especially, is off-limits. That's all very well, but Jack is gradually losing his mind. After all, strange occurrences and blood-chilling visions have trapped the family in a silent gargantuan prison hammered by endless snowstorms. And now, incessant voices inside Jack's head demand sacrifice. However, is Jack capable of murder?",
+  "Language": "English",
+  "Country": "United Kingdom, United States",
+  "Awards": "6 wins & 9 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.4/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "68/100"
+    }
+  ],
+  "Metascore": "68",
+  "imdbRating": "8.4",
+  "imdbVotes": "1,246,582",
+  "imdbID": "tt0081505",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$47,194,352",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

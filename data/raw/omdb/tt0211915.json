@@ -1,0 +1,36 @@
+{
+  "Title": "Amélie",
+  "Year": "2002",
+  "Rated": "R",
+  "Released": "08 Feb 2002",
+  "Runtime": "122 min",
+  "Genre": "Comedy, Romance",
+  "Director": "Jean-Pierre Jeunet",
+  "Writer": "Guillaume Laurant, Jean-Pierre Jeunet",
+  "Actors": "Audrey Tautou, Mathieu Kassovitz, Rufus",
+  "Plot": "Young Amélie Poulain works in a Paris café, lives alone, and surreptitiously helps people. Whether it's secretly returning the childhood treasures of a middle-aged man or matchmaking for the lovelorn, Amélie gives fate a helping hand. Her world takes a new, exciting turn when she meets Nino.",
+  "Language": "French, Russian, English",
+  "Country": "France, Germany",
+  "Awards": "Nominated for 5 Oscars. 60 wins & 74 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BOTNmYzY0MWQtZGZmNy00Y2Y4LWFmMDQtMTZjYTdiYzEwZGQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.2/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "70/100"
+    }
+  ],
+  "Metascore": "70",
+  "imdbRating": "8.2",
+  "imdbVotes": "848,391",
+  "imdbID": "tt0211915",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$33,712,444",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

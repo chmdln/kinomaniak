@@ -1,0 +1,36 @@
+{
+  "Title": "Titanic",
+  "Year": "1997",
+  "Rated": "PG-13",
+  "Released": "19 Dec 1997",
+  "Runtime": "194 min",
+  "Genre": "Drama, Romance",
+  "Director": "James Cameron",
+  "Writer": "James Cameron",
+  "Actors": "Leonardo DiCaprio, Kate Winslet, Billy Zane",
+  "Plot": "84 years later, a 100 year-old woman named Rose DeWitt Bukater tells the story to her granddaughter Lizzy Calvert, Brock Lovett, Lewis Bodine, Bobby Buell and Anatoly Mikailavich on the Keldysh about her life set in April 10th 1912, on a ship called Titanic when young Rose boards the departing ship with the upper-class passengers and her mother, Ruth DeWitt Bukater, and her fiancé, Caledon Hockley. Meanwhile, a drifter and artist named Jack Dawson and his best friend Fabrizio De Rossi win third-class tickets to the ship in a game. And she explains the whole story from departure until the death of Titanic on its first and last voyage April 15th, 1912 at 2:20 in the morning.",
+  "Language": "English, Swedish, Italian, French",
+  "Country": "United States, Mexico",
+  "Awards": "Won 11 Oscars. 126 wins & 84 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.0/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "75/100"
+    }
+  ],
+  "Metascore": "75",
+  "imdbRating": "8.0",
+  "imdbVotes": "1,415,842",
+  "imdbID": "tt0120338",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$674,354,882",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

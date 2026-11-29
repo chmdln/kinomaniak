@@ -1,0 +1,36 @@
+{
+  "Title": "A Quiet Place",
+  "Year": "2018",
+  "Rated": "PG-13",
+  "Released": "06 Apr 2018",
+  "Runtime": "90 min",
+  "Genre": "Drama, Horror, Sci-Fi",
+  "Director": "John Krasinski",
+  "Writer": "Bryan Woods, Scott Beck, John Krasinski",
+  "Actors": "Emily Blunt, John Krasinski, Millicent Simmonds",
+  "Plot": "In a devastated Earth overrun by myriads of invincible extraterrestrial predators, the Abbotts struggle to survive in the desolate death trap of New York City. In this muffled dystopia, utter silence may offer a chance to stay alive, as even the slightest noise can attract the deadly invaders. However, despite twelve months of relentless terror, the resilient Abbotts remain unbroken, mastering the art of survival. But now, more than ever, they must live by one rule: don't make a sound or suffer the consequences.",
+  "Language": "English, American Sign Language",
+  "Country": "United States",
+  "Awards": "Nominated for 1 Oscar. 38 wins & 129 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMjI0MDMzNTQ0M15BMl5BanBnXkFtZTgwMTM5NzM3NDM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.5/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "82/100"
+    }
+  ],
+  "Metascore": "82",
+  "imdbRating": "7.5",
+  "imdbVotes": "670,883",
+  "imdbID": "tt6644200",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$188,024,361",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}
