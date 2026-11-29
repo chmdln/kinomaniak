@@ -102,8 +102,8 @@ def show(films: list[dict], picks: list[Pick]) -> None:
     """Print chosen films: everything from the catalog, only `why` from the model."""
     for n, (film, p) in enumerate(zip(films, picks), start=1):
         print(f"{n}. {film['title']} ({film['year']}, {film['minutes']} мин)")
-        print(f"   {film['description']}")
-        print(f"   Почему: {p.why}")
+        print(f"   Описание: {film['description']}")
+        print(f"   Причина: {p.why}")
 
 
 def fail(model: str, request: dict, outcome: str, started: float, completion=None, **extra):
